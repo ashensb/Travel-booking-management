@@ -1,0 +1,202 @@
+/* Container */
+.package-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+  height: 100%;
+}
+
+/* Destination Lists */
+.destination-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.destination-item {
+  background: rgba(52, 152, 219, 0.1);
+  color: #3498db;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-left: 2px solid #3498db;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.destination-item:hover {
+  background: rgba(52, 152, 219, 0.15);
+}
+
+.destination-item::before {
+  content: "📍";
+  margin-right: 6px;
+  font-size: 0.8rem;
+}
+
+.package-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Image Section */
+.package-image-container {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.package-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.package-image-placeholder {
+  font-size: 1.2rem;
+  color: #777;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Content Section */
+.package-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.package-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #2c3e50;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Badges */
+.package-badges {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge-price { background: #eaf6ff; color: #0b62a4; border: 1px solid #c8e4fb; }
+.badge-vehicle { background: #e8f8f2; color: #0f5132; border: 1px solid #bfe6d7; }
+.badge-visitors { background: #fff3e6; color: #9a5a00; border: 1px solid #ffd6a8; }
+.badge-type { background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; }
+
+/* Clamp long descriptions */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+/* Details Grid */
+.package-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+  /* keep details area compact for consistent card heights */
+  max-height: 140px;
+  overflow: hidden;
+}
+
+.package-detail-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  padding: 8px 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #ececec;
+}
+
+.package-detail-label {
+  font-weight: 600;
+  color: #34495e;
+}
+
+.package-detail-value {
+  color: #555;
+  text-align: right;
+}
+
+/* Buttons */
+.package-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+  gap: 10px;
+}
+
+.package-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+  text-align: center;
+  flex: 1;
+  margin: 0 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Update Button */
+.package-btn-update {
+  background: #3498db;
+  color: #fff;
+}
+
+.package-btn-update:hover {
+  background: #2980b9;
+}
+
+/* Delete Button */
+.package-btn-delete {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.package-btn-delete:hover {
+  background: #c0392b;
+}

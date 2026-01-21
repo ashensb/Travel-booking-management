@@ -1,0 +1,112 @@
+.signup-customer-page {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(135deg, #e8f5e9 0%, #e3f2fd 100%);
+	padding: 24px;
+}
+
+.signup-customer-container {
+	width: 100%;
+	max-width: 560px;
+	background: #ffffff;
+	border-radius: 16px;
+	box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+	padding: 28px;
+}
+
+.signup-customer-header {
+	text-align: center;
+	margin-bottom: 32px;
+}
+
+.signup-customer-header h1 {
+	margin: 0 0 6px;
+	font-size: 28px;
+	color: #1b5e20;
+}
+
+.signup-customer-header p {
+	margin: 0 0 20px;
+	color: #546e7a;
+}
+
+.signup-customer-form .form-group {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 14px;
+}
+
+.signup-customer-form label {
+	font-weight: 600;
+	margin-bottom: 6px;
+	color: #37474f;
+}
+
+.signup-customer-form input,
+.signup-customer-form select {
+	padding: 12px 14px;
+	border: 1px solid #e0e0e0;
+	border-radius: 10px;
+	font-size: 14px;
+	outline: none;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.signup-customer-form input:focus,
+.signup-customer-form select:focus {
+	border-color: #43a047;
+	box-shadow: 0 0 0 3px rgba(67,160,71,0.15);
+}
+
+.file-list {
+	margin-top: 8px;
+	padding-left: 18px;
+	color: #455a64;
+}
+
+.signup-customer-form .actions {
+	display: flex;
+	gap: 10px;
+	margin-top: 24px;
+}
+
+.signup-customer-form .btn {
+	padding: 12px 24px;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	font-weight: 600;
+	font-size: 14px;
+	transition: transform 0.1s ease, filter 0.2s ease, box-shadow 0.2s ease;
+	flex: 1;
+}
+
+.signup-customer-form .btn:active {
+	transform: translateY(1px);
+}
+
+.signup-customer-form .btn:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+.signup-customer-form .btn-primary {
+	background: linear-gradient(135deg, #43a047, #66bb6a);
+	color: #fff;
+}
+
+.signup-customer-form .btn-primary:hover:not(:disabled) {
+	box-shadow: 0 4px 12px rgba(67, 160, 71, 0.3);
+}
+
+.signup-customer-form .btn-secondary {
+	background: #f1f3f4;
+	color: #1f2937;
+	border: 1px solid #e0e0e0;
+}
+
+.signup-customer-form .btn-secondary:hover {
+	background: #e8eaf0;
+}

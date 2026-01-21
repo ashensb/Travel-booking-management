@@ -1,0 +1,200 @@
+/* Admin Bookings - Minimal Styles Used by adminBdetails.js */
+:root {
+  --ab-surface: #ffffff;
+  --ab-bg: #f6f8fb;
+  --ab-text: #0f172a;
+  --ab-muted: #64748b;
+  --ab-border: #e5e7eb;
+  --ab-primary: #2563eb;
+  --ab-danger: #dc2626;
+  --ab-radius: 12px;
+  --ab-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.admin-layout { display: flex; min-height: 100vh; background: var(--ab-bg); }
+.admin-main { flex: 1; }
+
+.sidebar {
+  width: 260px;
+ background: linear-gradient(135deg, #000000ad 0%, #000000ad 100%) !important;
+  color: #e5e7eb;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar .logo { color: #fff; margin: 0 0 16px 0; }
+.menu { list-style: none; padding: 0; margin: 0; }
+.menu .menu-divider { color: #9ca3af; font-size: 12px; margin: 8px 0; text-transform: uppercase; letter-spacing: 0.06em; }
+.menu li { padding: 10px 12px; border-radius: 8px; }
+.menu li.active, .menu li:hover { background: rgba(255,255,255,0.08); cursor: default; }
+
+.profile { display: flex; align-items: center; gap: 10px; padding: 10px 8px; border-top: 1px solid rgba(255,255,255,0.08); margin-top: 12px; }
+.avatar { border-radius: 50%; }
+
+.container {
+  background: var(--ab-surface);
+  border-radius: var(--ab-radius);
+  box-shadow: var(--ab-shadow);
+}
+
+.table {
+  width: 100%;
+  background: var(--ab-surface);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  border-collapse: collapse;
+}
+
+.table thead th {
+  background: #f1f5f9;
+  color: #0f172a;
+  border-bottom: 1px solid var(--ab-border);
+  padding: 12px 14px;
+}
+
+.table tbody td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--ab-border);
+}
+
+.table tbody tr { transition: background-color 0.15s ease; }
+.table-hover tbody tr:hover { background: #f8fafc; }
+
+.table td, .table th { vertical-align: middle; }
+
+.btn { display: inline-block; padding: 6px 10px; border-radius: 8px; font-size: 14px; cursor: pointer; border: none; }
+.btn-danger { color: #fff; background: linear-gradient(135deg, #ef4444, #dc2626); box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25); }
+.btn-danger:hover { filter: brightness(1.03); }
+
+/* Responsive tweaks for small screens */
+@media (max-width: 640px) {
+  .table thead { display: none; }
+  .table, .table tbody, .table tr, .table td { display: block; width: 100%; }
+  .table tr { margin-bottom: 12px; background: #fff; border-radius: 8px; padding: 8px 10px; }
+  .table td { border: none; padding: 8px 10px; }
+  .table td::before { content: attr(data-label); font-weight: 600; color: var(--ab-muted); display: block; margin-bottom: 4px; }
+}
+
+/* From Uiverse.io by vinodjangid07 */ 
+.button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgb(20, 20, 20);
+  border: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.164);
+  cursor: pointer;
+  transition-duration: .3s;
+  overflow: hidden;
+  position: relative;
+}
+
+.svgIcon {
+  width: 12px;
+  transition-duration: .3s;
+}
+
+.svgIcon path {
+  fill: white;
+}
+
+.button:hover {
+  width: 140px;
+  border-radius: 50px;
+  transition-duration: .3s;
+  background-color: rgb(255, 69, 69);
+  align-items: center;
+}
+
+.button:hover .svgIcon {
+  width: 50px;
+  transition-duration: .3s;
+  transform: translateY(60%);
+}
+
+.button::before {
+  position: absolute;
+  top: -20px;
+  content: "Delete";
+  color: white;
+  transition-duration: .3s;
+  font-size: 2px;
+}
+
+.button:hover::before {
+  font-size: 13px;
+  opacity: 1;
+  transform: translateY(30px);
+  transition-duration: .3s;
+}
+
+/* From Uiverse.io by aaronross1 */ 
+.edit-button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgb(20, 20, 20);
+  border: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.164);
+  cursor: pointer;
+  transition-duration: 0.3s;
+  overflow: hidden;
+  position: relative;
+  text-decoration: none !important;
+}
+
+.edit-svgIcon {
+  width: 17px;
+  transition-duration: 0.3s;
+}
+
+.edit-svgIcon path {
+  fill: white;
+}
+
+.edit-button:hover {
+  width: 140px;
+  border-radius: 50px;
+  transition-duration: 0.3s;
+  background-color: rgb(255, 69, 69);
+  align-items: center;
+}
+
+.edit-button:hover .edit-svgIcon {
+  width: 20px;
+  transition-duration: 0.3s;
+  transform: translateY(60%);
+  -webkit-transform: rotate(360deg);
+  -moz-transform: rotate(360deg);
+  -o-transform: rotate(360deg);
+  -ms-transform: rotate(360deg);
+  transform: rotate(360deg);
+}
+
+.edit-button::before {
+  display: none;
+  content: "Edit";
+  color: white;
+  transition-duration: 0.3s;
+  font-size: 2px;
+}
+
+.edit-button:hover::before {
+  display: block;
+  padding-right: 10px;
+  font-size: 13px;
+  opacity: 1;
+  transform: translateY(0px);
+  transition-duration: 0.3s;
+}

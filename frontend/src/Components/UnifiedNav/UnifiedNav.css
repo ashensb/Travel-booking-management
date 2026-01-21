@@ -1,0 +1,429 @@
+/* ====================================
+   UNIFIED NAVIGATION - SOFT BLUE THEME
+   ==================================== */
+
+/* CSS Variables for Easy Customization */
+:root {
+  --nav-primary: #072344a9;
+  --nav-primary-light: #072344a9;
+  --nav-primary-dark: #357ABD;
+  --nav-secondary: #E8F4FD;
+  --nav-accent: #5BA3F5;
+  --nav-text: #2C3E50;
+  --nav-text-light: #FFFFFF;
+  --nav-hover: #E3F2FD;
+  --nav-active: #BBDEFB;
+  --nav-shadow: rgba(74, 144, 226, 0.15);
+  --nav-border: rgba(74, 144, 226, 0.2);
+  --admin-color: #FF6B6B;
+  --admin-hover: #FF8787;
+  --transition-speed: 0.3s;
+}
+
+/* ====================================
+   MAIN NAVIGATION CONTAINER
+   ==================================== */
+.unified-nav {
+  background: rgb(0, 0, 0);
+  box-shadow: 0 4px 12px var(--nav-shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.nav-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ====================================
+   BRAND/LOGO SECTION
+   ==================================== */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  transition: transform var(--transition-speed) ease;
+}
+
+.nav-brand:hover {
+  transform: scale(1.05);
+}
+
+.brand-icon {
+  font-size: 2rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.brand-text {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: white !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  letter-spacing: 0.5px;
+}
+
+/* ====================================
+   DESKTOP NAVIGATION
+   ==================================== */
+.nav-links-desktop {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+ 
+}
+
+.nav-link {
+  padding: 0.75rem 1.25rem;
+  color: black !important;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all var(--transition-speed) ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.nav-link:hover {
+  background: rgba(112, 96, 96, 0.25);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.navI{
+  background: white !important;
+  
+  border-radius: 8px;
+}
+.nav-link.active {
+  background: rgba(103, 104, 104, 0.692) !important;
+  color: var(--nav-primary);
+ 
+}
+
+/* Admin Links Styling */
+.nav-link.admin-link {
+  background: rgba(255, 107, 107, 0.2);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+.nav-link.admin-link:hover {
+  background: var(--admin-color);
+  border-color: var(--admin-color);
+}
+
+.nav-link.admin-link.active {
+  background: var(--admin-color);
+  color: var(--nav-text-light);
+}
+
+/* Auth Links Styling */
+.nav-link.auth-link {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--nav-primary);
+  font-weight: 600;
+}
+
+.nav-link.auth-link:hover {
+  background: var(--nav-text-light);
+  transform: translateY(-2px) scale(1.05);
+}
+
+/* ====================================
+   USER MENU (DESKTOP)
+   ==================================== */
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: white !important;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+}
+
+.user-welcome {
+  color: var(--nav-text-light);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.logout-btn {
+  padding: 0.6rem 1.25rem;
+  background: rgba(255, 0, 0, 0.651) !important;
+  color: white !important;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-speed) ease;
+  font-size: 0.9rem;
+}
+
+.logout-btn:hover {
+  background: var(--nav-text-light);
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ====================================
+   MOBILE MENU BUTTON
+   ==================================== */
+.mobile-menu-btn {
+  display: none;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all var(--transition-speed) ease;
+  backdrop-filter: blur(10px);
+}
+
+.mobile-menu-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  width: 24px;
+  height: 20px;
+}
+
+.hamburger span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: var(--nav-text-light);
+  border-radius: 2px;
+  transition: all var(--transition-speed) ease;
+}
+
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* ====================================
+   MOBILE MENU
+   ==================================== */
+.mobile-menu {
+  display: none;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  background: linear-gradient(180deg, var(--nav-primary-light) 0%, var(--nav-primary) 100%);
+}
+
+.mobile-menu.open {
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+.mobile-menu-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.mobile-nav-link {
+  padding: 1rem 1.25rem;
+  color: var(--nav-text-light);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all var(--transition-speed) ease;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.mobile-nav-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(8px);
+}
+
+.mobile-nav-link.active {
+  background: var(--nav-text-light);
+  color: var(--nav-primary);
+  font-weight: 600;
+}
+
+.mobile-nav-link.admin-link {
+  background: rgba(255, 107, 107, 0.2);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+.mobile-nav-link.admin-link:hover {
+  background: var(--admin-color);
+}
+
+.mobile-nav-link.admin-link.active {
+  background: var(--admin-color);
+  color: var(--nav-text-light);
+}
+
+.mobile-nav-link.auth-link {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--nav-primary);
+  font-weight: 600;
+}
+
+/* ====================================
+   MOBILE USER MENU
+   ==================================== */
+.mobile-user-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 1.25rem;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.mobile-user-welcome {
+  color: var(--nav-text-light);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.mobile-logout-btn {
+  padding: 1rem;
+  background: var(--nav-text-light);
+  color: var(--nav-primary);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-speed) ease;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.mobile-logout-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ====================================
+   RESPONSIVE BREAKPOINTS
+   ==================================== */
+
+/* Tablet and Below */
+@media screen and (max-width: 1024px) {
+  .nav-links-desktop {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .nav-container {
+    padding: 1rem 1.5rem;
+  }
+}
+
+/* Mobile Optimization */
+@media screen and (max-width: 768px) {
+  .brand-text {
+    font-size: 1.5rem;
+  }
+
+  .brand-icon {
+    font-size: 1.75rem;
+  }
+
+  .nav-container {
+    padding: 0.875rem 1rem;
+  }
+
+  .mobile-menu-content {
+    padding: 1rem;
+  }
+}
+
+/* Small Mobile */
+@media screen and (max-width: 480px) {
+  .brand-text {
+    font-size: 1.25rem;
+  }
+
+  .brand-icon {
+    font-size: 1.5rem;
+  }
+
+  .mobile-nav-link {
+    padding: 0.875rem 1rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* ====================================
+   ACCESSIBILITY & ANIMATIONS
+   ==================================== */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Focus States for Accessibility */
+.nav-link:focus,
+.mobile-nav-link:focus,
+.logout-btn:focus,
+.mobile-logout-btn:focus,
+.mobile-menu-btn:focus {
+  outline: 3px solid rgba(255, 255, 255, 0.6);
+  outline-offset: 2px;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ====================================
+   PRINT STYLES
+   ==================================== */
+@media print {
+  .unified-nav {
+    display: none;
+  }
+}

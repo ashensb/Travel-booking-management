@@ -1,0 +1,405 @@
+/* ====================================
+   SUGGESTION - ISOLATED STYLES
+   ==================================== */
+
+/* Suggestion Page Container */
+.suggestion-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  padding: 40px 0;
+  position: relative;
+  overflow-x: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+
+.suggestion-page::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.05"><circle cx="30" cy="30" r="2"/></g></g></svg>');
+  pointer-events: none;
+}
+
+.submitss{
+  background: #000000;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+/* Suggestion Container */
+.suggestion-container {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Suggestion Typography */
+.suggestion-title {
+  font-size: clamp(24px, 4vw, 28px);
+  font-weight: 700;
+  color: #92400e;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Suggestion Card */
+.suggestion-card {
+  background: #ffffff;
+  border: 1px solid #fde68a;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.03),
+    0 20px 40px rgba(245, 158, 11, 0.12),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.suggestion-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 30px 60px rgba(0, 0, 0, 0.15),
+    0 12px 24px rgba(245, 158, 11, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+/* Suggestion Form Layout */
+.suggestion-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.suggestion-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .suggestion-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Suggestion Form Groups */
+.suggestion-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+
+.suggestion-label {
+  font-size: 15px;
+  color: #92400e;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Suggestion Input and Textarea */
+.suggestion-input, .suggestion-textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #d6dce5;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  color: #1e293b;
+}
+
+.suggestion-input:focus, .suggestion-textarea:focus {
+  outline: none;
+  border-color: #f59e0b;
+  box-shadow: 
+    0 0 0 4px rgba(245, 158, 11, 0.12),
+    0 4px 12px rgba(245, 158, 11, 0.15);
+  transform: translateY(-1px);
+}
+
+.suggestion-input:hover:not(:focus), .suggestion-textarea:hover:not(:focus) {
+  border-color: #d1d5db;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.suggestion-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Suggestion Hints */
+.suggestion-hint {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 6px;
+  line-height: 1.4;
+}
+
+/* Suggestion Buttons */
+.suggestion-btn {
+  padding: 14px 24px;
+  border-radius: 12px;
+  border: none;
+  background: #f1f5f9;
+  color: #374151;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  letter-spacing: -0.01em;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.suggestion-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: left 0.5s;
+}
+
+.suggestion-btn:hover::before {
+  left: 100%;
+}
+
+.suggestion-btn:hover {
+  background: #e2e8f0;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.suggestion-btn:active {
+  transform: translateY(0);
+}
+
+.suggestion-btn-primary {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #ffffff;
+  box-shadow: 
+    0 4px 12px rgba(245, 158, 11, 0.3),
+    0 2px 4px rgba(245, 158, 11, 0.1);
+}
+
+.suggestion-btn-primary:hover {
+  background: linear-gradient(135deg, #fbbf24 0%, #b45309 100%);
+  box-shadow: 
+    0 8px 24px rgba(245, 158, 11, 0.4),
+    0 4px 8px rgba(245, 158, 11, 0.15);
+  transform: translateY(-1px);
+}
+
+/* Suggestion Preview */
+.suggestion-preview {
+  margin-top: 12px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.suggestion-preview-image {
+  max-width: 240px;
+  max-height: 240px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  object-fit: cover;
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.03),
+    0 12px 24px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.suggestion-preview-image:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+/* Suggestion Actions */
+.suggestion-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+/* Suggestion File Input */
+.suggestion-input[type="file"] {
+  padding: 12px 16px;
+  background: #f8fafc;
+  border: 1px dashed #d1d5db;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.suggestion-input[type="file"]:hover {
+  border-color: #f59e0b;
+  background: #fef3c7;
+  transform: translateY(-1px);
+}
+
+.suggestion-input[type="file"]:focus {
+  border-color: #f59e0b;
+  background: #fef3c7;
+  box-shadow: 
+    0 0 0 4px rgba(245, 158, 11, 0.1),
+    0 4px 12px rgba(245, 158, 11, 0.15);
+}
+
+/* File input custom styling */
+.suggestion-input[type="file"]::file-selector-button {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-right: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.suggestion-input[type="file"]::file-selector-button:hover {
+  background: linear-gradient(135deg, #fbbf24 0%, #b45309 100%);
+  transform: translateY(-1px);
+}
+
+/* Webkit file input button */
+.suggestion-input[type="file"]::-webkit-file-upload-button {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-right: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.suggestion-input[type="file"]::-webkit-file-upload-button:hover {
+  background: linear-gradient(135deg, #fbbf24 0%, #b45309 100%);
+  transform: translateY(-1px);
+}
+
+/* Suggestion Thanks Modal */
+.suggestion-thanks-modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15,23,42,0.45);
+  z-index: 1000;
+}
+
+.suggestion-thanks-card {
+  background: #fff;
+  padding: 22px;
+  border-radius: 12px;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.2);
+}
+
+.suggestion-thanks-card h3 { 
+  margin-bottom: 8px; 
+  color: #92400e;
+}
+
+.suggestion-thanks-card p { 
+  color: #374151; 
+  margin-bottom: 14px; 
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(10px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+/* Focus states for accessibility */
+.suggestion-btn:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.suggestion-input:focus-visible, .suggestion-textarea:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .suggestion-page {
+    padding: 20px 0;
+    align-items: flex-start;
+  }
+  
+  .suggestion-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+  
+  .suggestion-container {
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .suggestion-actions {
+    flex-direction: column;
+  }
+  
+  .suggestion-btn {
+    width: 100%;
+  }
+  
+  .suggestion-page {
+    padding: 20px 0;
+  }
+  
+  .suggestion-title {
+    margin-bottom: 30px;
+  }
+}
+
+/* Enhanced interactive states */
+.suggestion-group:focus-within .suggestion-label {
+  color: #f59e0b;
+  transition: color 0.3s ease;
+}
+
+/* Loading state for form submission */
+.suggestion-form.submitting {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.suggestion-form.submitting .suggestion-btn-primary {
+  background: #9ca3af;
+  cursor: not-allowed;
+}

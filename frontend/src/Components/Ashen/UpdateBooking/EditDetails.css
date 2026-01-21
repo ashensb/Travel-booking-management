@@ -1,0 +1,559 @@
+/* Modern Edit Booking Form Styles */
+
+/* Base Container */
+.modern-edit-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff 0%, #ffffff 50%, #faf5ff 100%);
+  padding: 2rem 1rem;
+}
+.modern-btn-primary1 {
+  background: linear-gradient(135deg, #ebe2e2 0%, #e6e1e1 100%);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  width:1000px;
+  height: 50px;
+  font-size: 1.2rem;
+}
+
+.modern-edit-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.modern-edit-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.modern-edit-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.modern-edit-title .accent {
+  color: #4f46e5;
+}
+
+.modern-edit-subtitle {
+  color: #6b7280;
+  font-size: 1.125rem;
+}
+
+/* Grid Layout */
+.modern-edit-grid {
+  display: flex;
+  
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+
+
+/* Cards */
+.modern-card {
+  background: rgb(255, 255, 255);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0e7ff;
+  transition: all 0.3s ease;
+}
+
+.modern-card.contact-card {
+  border-color: #e0e7ff;
+  box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.1);
+}
+
+.modern-card.trip-card {
+  border-color: #f3e8ff;
+  box-shadow: 0 10px 15px -3px rgba(168, 85, 247, 0.1);
+}
+
+.modern-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Headers */
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.card-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.card-icon.indigo {
+  background-color: #e0e7ff;
+  color: #4f46e5;
+}
+
+.card-icon.purple {
+  background-color: #f3e8ff;
+  color: #a855f7;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Input Fields */
+.input-wrapper {
+  position: relative;
+}
+
+.modern-input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.75rem;
+  background-color: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.modern-input:hover {
+  border-color: #d1d5db;
+}
+
+.modern-input:focus {
+  border-color: #4f46e5;
+  background-color: white;
+  box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.1);
+}
+
+.modern-input.purple-focus:focus {
+  border-color: #a855f7;
+  box-shadow: 0 4px 6px -1px rgba(168, 85, 247, 0.1);
+}
+
+.input-icon {
+  position: absolute;
+  left: 0.875rem;
+  top: 0.875rem;
+  color: #9ca3af;
+  font-size: 1.25rem;
+}
+
+.modern-textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  outline: none;
+  resize: vertical;
+  min-height: 100px;
+  font-family: inherit;
+}
+
+.modern-textarea:hover {
+  border-color: #d1d5db;
+}
+
+.modern-textarea:focus {
+  border-color: #4f46e5;
+  background-color: white;
+  box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.1);
+}
+
+/* Vehicle Selection */
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .vehicle-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.vehicle-option {
+  position: relative;
+}
+
+.vehicle-option input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.vehicle-card {
+  padding: 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background-color: #f9fafb;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.vehicle-card:hover {
+  border-color: #c4b5fd;
+}
+
+.vehicle-option input[type="radio"]:checked + .vehicle-card {
+  border-color: #a855f7;
+  background-color: #faf5ff;
+  box-shadow: 0 4px 6px -1px rgba(168, 85, 247, 0.2);
+}
+
+.vehicle-emoji {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.vehicle-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.25rem;
+}
+
+.vehicle-seats {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.vehicle-price {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #a855f7;
+}
+
+.vehicle-checkmark {
+  position: absolute;
+  top: -0.5rem;
+  right: -0.5rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: #a855f7;
+  border-radius: 50%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.875rem;
+}
+
+.vehicle-option input[type="radio"]:checked ~ .vehicle-checkmark {
+  display: flex;
+}
+
+/* Price Summary Card */
+.price-summary-card {
+  background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  color: white;
+  
+  box-shadow: 0 20px 25px -5px rgba(79, 70, 229, 0.3);
+  position: sticky;
+  top: 1.5rem;
+}
+
+.price-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.price-header-icon {
+  font-size: 1.5rem;
+}
+
+.price-header-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.price-details {
+  margin-bottom: 1.5rem;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.price-label {
+  color: #c7d2fe;
+}
+
+.price-value {
+  font-weight: 500;
+}
+
+.price-divider {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.price-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-total-label {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.price-total-amount {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+/* Trust Badges */
+.trust-badges {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.trust-badge {
+  font-size: 0.75rem;
+  color: #c7d2fe;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.trust-badge:last-child {
+  margin-bottom: 0;
+}
+
+.trust-icon {
+  font-size: 1rem;
+}
+
+/* Buttons */
+.modern-btn {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  font-weight: 700;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+.modern-btn-primary {
+  background-color: white;
+  color: #4f46e5;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+.modern-btn-primary:hover {
+  background-color: #f9fafb;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+  transform: translateY(-1px);
+}
+
+.modern-btn-secondary {
+  background-color: #f3f4f6;
+  color: #374151;
+  border: 2px solid #e5e7eb;
+}
+
+.modern-btn-secondary:hover {
+  background-color: #e5e7eb;
+  border-color: #d1d5db;
+}
+
+/* Action row and primary/cancel styles */
+.action-row {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  align-items: center;
+}
+
+.subn {
+  flex: 1 1 auto;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed);
+  color: #fff;
+  border: none;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.18);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.subn:hover { transform: translateY(-2px); box-shadow: 0 16px 30px rgba(79,70,229,0.22); }
+
+.modern-btn-primary1 {
+  flex: 0 0 150px;
+  background: transparent;
+  color: #374151;
+ margin-top: 15px;
+  border: 1px solid #e5e7eb;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.modern-btn-primary1.cancel-btn:hover {
+  background: #f8fafc;
+}
+
+.modern-btn-icon {
+  font-size: 1.25rem;
+  transition: transform 0.2s ease;
+}
+
+.modern-btn-primary:hover .modern-btn-icon {
+  transform: translateX(4px);
+}
+
+.secure-text {
+  font-size: 0.75rem;
+  color: #c7d2fe;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* Action Buttons */
+.edit-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.edit-actions .modern-btn {
+  width: auto;
+  flex: 1;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767px) {
+  .modern-edit-title {
+    font-size: 2rem;
+  }
+
+  .modern-edit-subtitle {
+    font-size: 1rem;
+  }
+
+  .price-summary-card {
+    position: static;
+  }
+
+  .vehicle-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .edit-actions {
+    flex-direction: column;
+  }
+}
+
+/* Utility Classes */
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modern-card {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.modern-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.modern-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.modern-card:nth-child(3) {
+  animation-delay: 0.3s;
+}

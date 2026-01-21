@@ -1,0 +1,620 @@
+/* HomePayment.css - Simple Professional Form */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+/* No Cards Message */
+.no-cards-message {
+  padding: 1rem;
+  background-color: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  border-radius: 8px;
+  text-align: center;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.no-cards-message .link-button {
+  color: #5066ca;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 0.5rem;
+}
+
+.no-cards-message .link-button:hover {
+  text-decoration: underline;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color: #1e293b;
+  background-color: #ffffff;
+ 
+  padding: 0;
+}
+
+/* Payment Container */
+.home {
+  min-height: 100vh;
+  padding: 2rem;
+  background-color: #ffffff;
+}
+
+/* Page Header */
+.home .page-header {
+  max-width: 800px;
+  margin: 0 auto 2rem;
+  background-color: #5066ca91;
+  border-radius: 16px;
+  
+}
+
+.home .header-content {
+  background: #5066ca91;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+  text-align: center;
+  width: 800px;
+}
+
+.home .header-info {
+  width: 100%;
+}
+
+.home .page-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 0.5rem 0;
+  text-align: center;
+  width: 100%;
+}
+
+.home .page-subtitle {
+  font-size: 1rem;
+  color: #ffffff;
+  margin: 0;
+  font-weight: 400;
+  text-align: center;
+  width: 100%;
+}
+
+/* Form Container */
+.home .form-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+
+/* Payment Form */
+
+
+/* Form Grid */
+
+
+/* Form Group */
+.home .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.home .form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Form Labels */
+.home .form-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.home .label-icon {
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+/* Form Inputs */
+.home .form-input,
+.home .form-select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #1f2937;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.home .form-input:focus,
+.home .form-select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.home .form-input::placeholder {
+  color: #9ca3af;
+}
+
+.home .form-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.75rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+  padding-right: 2.5rem;
+}
+
+.home .form-select option {
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+/* Input Groups */
+.home .input-group {
+  position: relative;
+}
+
+.home .input-prefix {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+  font-size: 0.875rem;
+  pointer-events: none;
+}
+
+.home .amount-input {
+  padding-left: 2rem;
+}
+
+.home .mobile-input {
+  padding-left: 1rem;
+}
+
+/* Input Help Text */
+.home .input-help {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* Card Details Section */
+.card-details {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+}
+
+.card-details .section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.card-details .section-header h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.card-details .section-icon {
+  font-size: 1.5rem;
+}
+
+/* Form Row for side-by-side fields */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Bank Details Section */
+.home .bank-details {
+  grid-column: 1 / -1;
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  margin-top: 1rem;
+}
+
+.home .section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.home .section-header h3 {
+  margin: 0;
+  color: #374151;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.home .section-icon {
+  font-size: 1.5rem;
+  opacity: 0.5;
+}
+
+.home .bank-details .form-group {
+  margin-bottom: 1rem;
+}
+
+/* File Upload */
+.home .file-upload-container {
+  position: relative;
+}
+
+.home .file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.home .file-upload-label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 2px dashed #d1d5db;
+  border-radius: 8px;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.home .file-upload-label:hover {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.home .upload-icon {
+  font-size: 2rem;
+  color: #6b7280;
+}
+
+.home .upload-text {
+  flex: 1;
+}
+
+.home .upload-title {
+  font-weight: 500;
+  color: #374151;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.home .upload-subtitle {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* File Preview */
+.home .file-preview {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #eff6ff;
+  border-radius: 8px;
+  border: 1px solid #bfdbfe;
+}
+
+.home .file-icon {
+  font-size: 1.5rem;
+  color: #2563eb;
+}
+
+.home .file-info {
+  flex: 1;
+}
+
+.home .file-name {
+  font-weight: 500;
+  color: #374151;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.home .file-size {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* Form Actions */
+.home .form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.home .action-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Button Styles */
+/* From Uiverse.io by Madflows */ 
+.home .button {
+  position: relative;
+  overflow: hidden;
+  height: 3rem;
+  padding: 0 2rem;
+  border-radius: 1.5rem;
+  background: #3d3a4e;
+  background-size: 400%;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+
+
+/* H Button (Secondary Button) */
+.home .Hbutton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  background: #ffffff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  font-family: inherit;
+}
+
+.home .Hbutton:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: #1f2937;
+}
+.home .sbutton {
+  background: #7761f393;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  width: 200px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+}
+.home .Hbutton-content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home {
+    padding: 1rem;
+  }
+
+  .form-card {
+    padding: 1.5rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .page-title {
+    font-size: 1.5rem;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+    gap: 1rem;
+  }
+
+  .action-buttons {
+    width: 100%;
+  }
+
+  .button,
+  .Hbutton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-content {
+    padding: 1.5rem;
+  }
+
+  .form-card {
+    padding: 1rem;
+  }
+
+  .page-title {
+    font-size: 1.25rem;
+  }
+
+  .bank-details {
+    padding: 1rem;
+  }
+
+  .file-upload-label {
+    padding: 1rem;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Focus States for Accessibility */
+.button:focus-visible,
+.Hbutton:focus-visible,
+.form-input:focus-visible,
+.form-select:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Loading State */
+.button.loading {
+  pointer-events: none;
+}
+
+.button.loading .button-content::after {
+  content: '';
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+  margin-left: 0.5rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+/* Success/Error States */
+.form-input.success {
+  border-color: #10b981;
+  background-color: #ecfdf5;
+}
+
+.form-input.error {
+  border-color: #ef4444;
+  background-color: #fef2f2;
+}
+
+.error-message {
+  color: #ef4444;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+/* Readonly Input Styles */
+.readonly-input {
+  background-color: #f8fafc !important;
+  color: #64748b !important;
+  cursor: not-allowed !important;
+  border-color: #e2e8f0 !important;
+}
+
+.readonly-indicator {
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-left: 0.5rem;
+}
+
+/* Save Card Section */
+.home .save-card-section {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.home .checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.home .checkbox-input {
+  width: 18px;
+  height: 18px;
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.home .checkbox-text {
+  font-size: 0.95rem;
+  user-select: none;
+}
+
+.home .card-nickname-section {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.home .save-card-btn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.home .save-card-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.home .save-card-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}

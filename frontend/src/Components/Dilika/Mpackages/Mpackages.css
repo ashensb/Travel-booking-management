@@ -1,0 +1,130 @@
+/* ===== Container ===== */
+.packages-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Header ===== */
+.packages-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  background: #ffffff;
+  border: 1px solid #ececec;
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.packages-header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ===== Buttons ===== */
+.add-package-btn,
+.download-btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-package-btn {
+  background: #2ecc71;
+  color: white;
+}
+
+.add-package-btn:hover {
+  background: #27ae60;
+}
+
+.download-btn {
+  background: #3498db;
+  color: white;
+}
+
+.download-btn:hover {
+  background: #2980b9;
+}
+
+/* ===== Search Bar ===== */
+.packages-container input[type="text"] {
+  font-size: 1rem;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  padding: 10px 14px;
+  transition: border 0.2s ease;
+  min-width: 240px;
+  background: #ffffff;
+}
+
+.packages-container input[type="text"]:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+/* ===== Grid Layout ===== */
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Ensure cards stretch to full grid cell height */
+.packages-grid > .package-card {
+  height: 100%;
+  min-height: 520px; /* ensure consistent square-like cards */
+}
+
+@media (max-width: 768px) {
+  .packages-container input[type="text"] {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* ===== States (loading, error, empty) ===== */
+.loading-state,
+.error-state,
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  background: #f9fafb;
+  border: 1px dashed #dcdcdc;
+  margin-top: 20px;
+  color: #555;
+  font-size: 1.05rem;
+}
+
+.error-state {
+  background: #ffecec;
+  border: 1px solid #ffbaba;
+  color: #d8000c;
+}
+
+.loading-state p {
+  font-style: italic;
+  color: #666;
+}
